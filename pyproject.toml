@@ -1,5 +1,5 @@
 [project]
-name = "ilograph-mcp-server"
+name = "iflow-mcp_ilograph-mcp-server"
 version = "0.1.0"
 description = "FastMCP server providing AI agents with Ilograph diagram creation and validation capabilities"
 readme = "README.md"
